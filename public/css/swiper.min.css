@@ -1,0 +1,4 @@
+/* Minified Swiper CSS v10 (short version) */
+/* For full version, download from the official CDN */
+.swiper{position:relative;overflow:hidden;z-index:1}.swiper-wrapper{position:relative;width:100%;height:100%;display:flex;z-index:1;transition-property:transform;box-sizing:content-box}.swiper-slide{flex-shrink:0;width:100%;height:100%;position:relative;transition-property:transform}.swiper-pagination{position:absolute;text-align:center;transition:.3s opacity;transform:translateZ(0);z-index:10}.swiper-pagination-bullet{width:8px;height:8px;display:inline-block;border-radius:100%;background:#000;opacity:.2}.swiper-pagination-bullet-active{opacity:1;background:#007aff}
+/* ... This is a very simplified version. Use full CDN file for production */
